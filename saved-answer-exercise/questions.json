@@ -1,0 +1,24 @@
+[
+  {
+    "id": "garden-1",
+    "question": "When should I start tomato seeds?",
+    "asked": "2019-10-02T12:00:00Z",
+    "replies": [
+      "2019-10-02T19:00:00Z"
+    ]
+  },
+  {
+    "id": "garden-2",
+    "question": "What size pot works for basil?",
+    "asked": "2019-10-07T15:00:00Z",
+    "replies": [
+      "2019-10-09T16:00:00Z"
+    ]
+  },
+  {
+    "id": "garden-3",
+    "question": "Can I dry mint indoors?",
+    "asked": "2019-10-09T11:00:00Z",
+    "replies": []
+  }
+]
