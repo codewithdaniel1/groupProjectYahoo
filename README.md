@@ -29,3 +29,5 @@ module.exports = {
 
 Clone Repo and Run my program:
 Clone from my repo and type "nightwatch" in the terminal
+
+The [saved-answer exercise](saved-answer-exercise/) checks reply timing using a small offline sample.
