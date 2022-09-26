@@ -5,7 +5,12 @@ const file = args[0] || path.join(__dirname, 'questions.json');
 const questions = JSON.parse(fs.readFileSync(file, 'utf8'));
 function firstReply(question) {
       if (!question.replies.length) return null;
-      return (Math.min(...question.replies.map(value => Date.parse(value))) - Date.parse(question.asked)) / 3600000;
+      const asked = Date.parse(question.asked);
+  const answers = question.replies.map(value => Date.parse(value));
+  if (!Number.isFinite(asked) || answers.some(value => !Number.isFinite(value) || value < asked)) {
+    throw new Error('Check the timestamps for ' + question.id);
+  }
+  return (Math.min(...answers) - asked) / 3600000;
     }
 
 function status(hours, limit) {
