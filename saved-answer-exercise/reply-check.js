@@ -20,7 +20,11 @@ function status(hours, limit) {
 
 const limit = args[1] === undefined ? 24 : Number(args[1]);
 if (!Number.isFinite(limit) || limit <= 0) throw new Error('Use a positive hour limit');
+const totals = Object.create(null);
 for (const row of questions) {
   const hours = firstReply(row);
-  console.log(row.id, hours, status(hours, limit));
+  const result = status(hours, limit);
+  totals[result] = (totals[result] || 0) + 1;
+  console.log(row.id, hours, result);
 }
+console.log(totals);
